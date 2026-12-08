@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# FastF1 local data cache
+f1_cache/
+
+# Generated model & runtime outputs
+f1_xgb_model.joblib
+f1_dashboard_data.json
+reports/xgb_report_*.csv
+
+# Environment variables & OS files
+.env
+.DS_Store
+Thumbs.db
